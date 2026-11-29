@@ -1,0 +1,90 @@
+# tinted-taskwarrior
+# Scheme name: Lavense
+# Scheme author: Madeline Hashcube &lt;hashcube.dev&gt;
+# Scheme: base16-lavense (dark)
+#
+# Template: https://github.com/jfishe/tinted-taskwarrior
+# Rule set modelled on Taskwarrior's solarized-dark-256.theme
+# (Copyright 2006 - 2021, Tomas Babej, Paul Beckingham, Federico Hernandez;
+# MIT License, see THIRD-PARTY-NOTICES.md).
+#
+# Taskwarrior supports at most 256 colors. Each scheme color has been mapped to
+# the nearest xterm-256 color (rgbRGB cube or grayN ramp, CIEDE2000); the
+# trailing comment on each line gives the original scheme hex. Cube entries
+# 16-21 are never used because tinted-shell redefines them.
+#
+# Usage, in a taskrc:
+#   include ~/.local/share/tinted-theming/tinty/tinted-taskwarrior-taskwarrior-file.theme
+
+rule.precedence.color=deleted,completed,active,keyword.,tag.,project.,overdue,scheduled,due.today,due,blocked,blocking,recurring,tagged,uda.
+
+# General decoration
+color.label=rgb201  # #773764
+color.label.sort=rgb335  # #a3b7f3
+color.alternate=on rgb101  # #5b1f4b
+color.header=rgb335  # #a3b7f3
+color.footnote=rgb143  # #54d1bc
+color.warning=rgb101 on rgb431  # #4c143e on #deb250
+color.error=rgb523  # #f49ab6
+color.debug=rgb143  # #54d1bc
+
+# Task state
+color.completed=rgb201  # #773764
+color.deleted=rgb201  # #773764
+color.active=rgb101 on rgb241  # #4c143e on #80d16e
+color.recurring=rgb143  # #54d1bc
+color.scheduled=rgb335  # #a3b7f3
+color.until=
+color.blocked=rgb201  # #773764
+color.blocking=rgb101 on rgb435  # #4c143e on #d0a4f0
+
+# Project
+color.project.none=
+
+# Priority
+color.uda.priority.H=rgb532  # #f3a286
+color.uda.priority.M=rgb431  # #deb250
+color.uda.priority.L=rgb335  # #a3b7f3
+
+# Tags
+color.tag.next=rgb435  # #d0a4f0
+color.tag.none=
+color.tagged=
+
+# Due
+color.due=rgb431  # #deb250
+color.due.today=rgb532  # #f3a286
+color.overdue=rgb523  # #f49ab6
+
+# Report: burndown
+color.burndown.done=rgb101 on rgb241  # #4c143e on #80d16e
+color.burndown.pending=rgb101 on rgb523  # #4c143e on #f49ab6
+color.burndown.started=rgb101 on rgb431  # #4c143e on #deb250
+
+# Report: history
+color.history.add=rgb101 on rgb523  # #4c143e on #f49ab6
+color.history.delete=rgb101 on rgb431  # #4c143e on #deb250
+color.history.done=rgb101 on rgb241  # #4c143e on #80d16e
+
+# Report: summary
+color.summary.background=on rgb101  # #5b1f4b
+color.summary.bar=rgb101 on rgb241  # #4c143e on #80d16e
+
+# Command: calendar
+color.calendar.due=rgb101 on rgb431  # #4c143e on #deb250
+color.calendar.due.today=rgb101 on rgb532  # #4c143e on #f3a286
+color.calendar.holiday=rgb101 on rgb435  # #4c143e on #d0a4f0
+color.calendar.overdue=rgb101 on rgb523  # #4c143e on #f49ab6
+color.calendar.scheduled=rgb101 on rgb335  # #4c143e on #a3b7f3
+color.calendar.today=rgb101 on rgb143  # #4c143e on #54d1bc
+color.calendar.weekend=rgb201  # #773764
+color.calendar.weeknumber=rgb201  # #773764
+
+# Command: sync
+color.sync.added=rgb241  # #80d16e
+color.sync.changed=rgb431  # #deb250
+color.sync.rejected=rgb523  # #f49ab6
+
+# Command: undo
+color.undo.after=rgb241  # #80d16e
+color.undo.before=rgb523  # #f49ab6
