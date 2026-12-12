@@ -65,6 +65,7 @@ never affected.
 ## Layout
 
 - `src/taskwarrior.theme.in`: the theme, with `hex:@ROLE@` placeholders.
+
 - `gen-templates.sh`: expands the roles into `templates/base16.mustache`
   (base16 and base24) and `templates/tinted8.mustache`.
 
@@ -80,9 +81,12 @@ never affected.
   xterm-256 color name. It uses only the standard library and is idempotent.
   `build.sh` runs it on `taskwarrior/`, and the tinty hook runs it on the
   applied theme.
+
 - `taskwarrior/`: built output, one file per scheme. It's committed, and tinty
   reads it directly.
+
 - `demo/`: an isolated Taskwarrior rc and database for previewing themes.
+
 - `tests/`: pytest.
 
 ## Development
