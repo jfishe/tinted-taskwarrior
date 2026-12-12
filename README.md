@@ -95,12 +95,15 @@ uv run pytest       # every theme loads in Taskwarrior; quantizer; demo data
 uv run ruff check . && uv run ruff format --check . && uv run pyrefly check
 ```
 
-`build.sh` builds against the upstream tinted-theming schemes plus the
-`[[schemes.extras]]` in [`tinty.toml`](tinty.toml), such as
+`build.sh` builds against the upstream tinted-theming schemes, using
+[`tinty.toml`](tinty.toml) and its own data dir (`.cache/tinty`), not your
+personal tinty setup. It rebuilds `taskwarrior/` from scratch, so removed
+schemes disappear.
+
+Schemes from `[[schemes.extras]]` in your own tinty config (such as
 [tinted-colortemplate](https://github.com/jfishe/tinted-colortemplate)'s
-solarized8. It uses that config and its own data dir (`.cache/tinty`), not
-your personal tinty setup. It rebuilds `taskwarrior/` from scratch, so removed
-schemes disappear. (`tinty build .` alone reads only the upstream schemes.)
+solarized8) are not committed: tinty renders them into its clone of this repo
+when you apply them, and the hook quantizes them.
 
 The [update workflow](.github/workflows/update.yml) runs the same `build.sh`
 with the same tinty release (pinned there; keep it in step with your local

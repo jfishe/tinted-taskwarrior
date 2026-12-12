@@ -1,8 +1,6 @@
-# tinty config used only by build.sh (with its own data dir, .cache/tinty).
-# Lists the scheme repositories to build against in addition to the upstream
-# tinted-theming/schemes, which tinty always includes.
+# tinty config used only by build.sh (with its own data dir, .cache/tinty), so
+# builds never read your personal tinty setup. tinty always includes the
+# upstream tinted-theming/schemes. Do not add [[schemes.extras]] here: tinty
+# renders extras into the user's clone at apply time, and committed copies
+# would be overwritten there, leaving the clone dirty and blocking tinty update.
 items = []
-
-[[schemes.extras]]
-name = "tinted-colortemplate"
-path = "https://github.com/jfishe/tinted-colortemplate"

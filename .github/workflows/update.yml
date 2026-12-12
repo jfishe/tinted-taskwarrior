@@ -42,8 +42,7 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends taskwarrior
 
-      # Upstream schemes plus the [[schemes.extras]] in tinty.toml; the same
-      # script and inputs as a local build.
+      # Upstream schemes only; the same script and inputs as a local build.
       - name: "Build"
         run: ./build.sh
 
